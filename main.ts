@@ -1,3 +1,14 @@
+// STARHOOK — Salvage Rush (make.fun best-game-01 entry, repo Wayot07/neon-starhook-salvage).
+// A neon arcade salvage game: pilot a grappling hook through a drifting debris field, snag
+// valuable salvage, dodge hazards, and chain combos before the run timer runs out. The game
+// itself lives in game/ (static files a desktop browser loads offline, game/index.html at the
+// root) and the screenshots in screenshots/ (first by name is the cover). This file is the
+// entry point that hands the game in: it copies game/ and screenshots/ from beside this file
+// into the output directory (MAKEFUN_OUTPUT_DIR, or /output inside the grader) and writes
+// output/dossier.json — the summary the judge reads — via buildDossier from the vendored
+// make.fun library in vendor/makefun-game.ts. Serve it locally with `node serve.ts`, then open
+// http://localhost:8080.
+//
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
